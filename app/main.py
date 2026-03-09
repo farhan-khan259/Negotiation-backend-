@@ -12,6 +12,8 @@ from app.models.negotiation import Negotiation  # noqa: F401
 from app.models.message import Message  # noqa: F401
 from app.models.embedding import Embedding  # noqa: F401
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.PROJECT_NAME,
     description="Backend API for Autonomous AI Negotiation Platform",
